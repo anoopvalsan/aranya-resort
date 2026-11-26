@@ -12,7 +12,7 @@ GitHub Pages: deploy `main` from the repository root. The `CNAME` file sets `res
 
 ## Features
 
-Responsive mobile menu, cinematic hero entrance, reduced-motion support, self-hosted fonts and images, date validation, transferable stay enquiry details, downloadable enquiry, FAQ, sitemap, SEO metadata.
+Sticky header, 5px image corners, subtle surface shadows, clean directory URLs with legacy redirects, responsive mobile menu, cinematic hero entrance, reduced-motion support, self-hosted fonts and images, date validation, transferable stay enquiry details, downloadable enquiry, FAQ, sitemap, SEO metadata.
 
 ## Before accepting reservations
 
